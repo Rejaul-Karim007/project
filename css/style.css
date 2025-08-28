@@ -1,0 +1,269 @@
+/* ========== Global Reset & Base ========== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+  font-family: "Poppins", sans-serif;
+  color: #eaeaea;        /* Light text */
+  line-height: 1.7;
+  background: #000000;   /* Pure Black Background */
+}
+
+
+
+section {
+    padding: 80px 0;
+    /* প্রতিটা section এর উপর-নিচে space */
+}
+
+/* Headings */
+h1, h2, h3, h4, h5, h6 {
+    font-weight: 600;
+    color: white;
+    margin-bottom: 20px;
+}
+
+
+/* Paragraphs */
+p {
+    color: white;
+    font-size: 1rem;
+    margin-bottom: 15px;
+}
+
+
+/* Buttons */
+.btn {
+    border-radius: 5px;
+    font-weight: 500;
+    padding: 10px 25px;
+    background: #0d6efd;
+    border: none;
+    color: #fff;
+}
+
+.nav-link {
+    margin-left: 8px;
+    color: white;
+}
+
+.navbar .nav-link {
+  color: #fff !important;  
+  font-weight: 500;
+}
+
+.navbar .nav-link:hover,
+.navbar .nav-link:focus {
+  color: #fff !important;   
+  background: transparent !important; 
+}
+
+
+/* ====banner_section==== */
+.banner_section{
+    width: 100%;
+    height: 100vh;
+    padding: 60px 0px;
+}
+.banner_heading{font-family: Outfit;
+font-weight: 500;
+font-style: Medium;
+font-size: 60px;
+leading-trim: NONE;
+line-height: 66px;
+letter-spacing: 0px;
+text-align: center;
+padding: 0px 340px;
+margin-bottom: 20px;
+
+
+}
+.banner_des{
+    font-family: Inter;
+font-weight: 400;
+font-style: Regular;
+font-size: 18px;
+leading-trim: NONE;
+line-height: 28px;
+letter-spacing: 0px;
+text-align: center;
+padding: 0px 340px;
+margin-bottom: 20px;
+}
+/* ============ */
+
+.banner_section{
+    padding: 60px 0px;
+}
+
+.brand_headig{
+font-family: Outfit;
+font-weight: 500;
+font-style: Medium;
+font-size: 24px;
+leading-trim: NONE;
+line-height: 34px;
+letter-spacing: 0px;
+text-align: center;
+margin-bottom: 30px;
+}
+
+/* ======create==== */
+.create_section{
+padding: 50px 0px;
+}
+.create_title{
+    font-family: Outfit;
+font-weight: 600;
+font-style: SemiBold;
+font-size: 42px;
+leading-trim: NONE;
+line-height: 48px;
+letter-spacing: 0px;
+padding: 0px 20px;
+margin-bottom: 20px;
+
+}
+.create_text {
+    font-family: Inter;
+    font-weight: 400;
+    font-style: Regular;
+    font-size: 21px;
+    leading-trim: NONE;
+    line-height: 28px;
+    letter-spacing: 0px;
+    padding: 0px 25px;
+    margin-bottom: 20;
+}
+.create_block {
+    display: flex;
+    flex-direction: column;
+    justify-content: center; 
+    height: 100%;            
+    padding: 20px;           
+    gap: 15px;              
+}
+
+.create_btn {
+    display: inline-block; 
+    padding: 10px 25px;  
+    font-size: 16px;      
+    border-radius: 5px;
+   
+}
+/* ======write====== */
+.write_section{
+
+padding: 50px 0px;
+}
+.write_title{font-family: Outfit;
+font-weight: 600;
+font-style: SemiBold;
+font-size: 42px;
+leading-trim: NONE;
+line-height: 48px;
+letter-spacing: 0px;
+}
+.write_text {
+    padding: 0px 48px;
+    font-family: Inter;
+    font-weight: 400;
+    font-style: Regular;
+    font-size: 20px;
+    leading-trim: NONE;
+    line-height: 28px;
+    letter-spacing: 0px;
+}
+/* ====feature_section==== */
+.features_section{}
+.section_title{font-family: Outfit;
+font-weight: 600;
+font-style: SemiBold;
+font-size: 42px;
+leading-trim: NONE;
+line-height: 48px;
+letter-spacing: 0px;
+text-align: center;
+}
+.section_text {
+    font-family: Inter;
+    padding: 0px 290px;
+    font-weight: 400;
+    font-style: Regular;
+    font-size: 22px;
+    leading-trim: NONE;
+    line-height: 28px;
+    letter-spacing: 0px;
+    text-align: center;
+}
+
+/* =====custom======= */
+.customers_section{
+padding: 50px 0px;
+}
+.customers_title{
+    font-family: Outfit;
+font-weight: 600;
+font-style: SemiBold;
+font-size: 42px;
+leading-trim: NONE;
+line-height: 48px;
+letter-spacing: 0px;
+text-align: center;
+vertical-align: middle;
+
+}
+.customers_text{
+font-family: Inter;
+font-weight: 400;
+font-style: Regular;
+font-size: 18px;
+leading-trim: NONE;
+line-height: 28px;
+letter-spacing: 0px;
+text-align: center;
+
+}
+/* Card Block */
+.custom_card {
+    background-color: #fff; /* ব্যাকগ্রাউন্ড সাদা */
+    color: #000;            /* লেখা কালো */
+}
+
+/* Logo */
+.card_logo {
+    width: 40px;
+    height: 40px;
+    object-fit: cover;
+    border-radius: 50%;
+}
+
+/* Heading */
+.card_heading {
+    font-size: 0.9rem;
+    font-weight: 600;
+    color: #000; /* কালো লেখা */
+}
+
+/* Short description in flex block */
+.card_para {
+    font-size: 0.75rem;
+    color: #555; /* হালকা কালো */
+}
+
+/* Icon */
+.card_icon {
+    font-size: 1rem;
+    color: #ffd700;
+}
+
+/* Paragraph / Extra Text */
+.card_text_02 {
+    font-size: 0.8rem;
+    color: #000; /* কালো লেখা */
+    line-height: 1.4;
+}
+/* ====card_section===== */
